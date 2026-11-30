@@ -11,7 +11,7 @@ const violaImage = '/images/viola/viola-ion.webp';
 >
 <main class="pv">
 
-  <p class="pv-eyebrow">Privacy · Draft for legal review · November 2026</p>
+  <p class="pv-eyebrow">Privacy · November 2026</p>
   <h1 class="pv-title">How we hold<br><em>what you share.</em></h1>
 
   <div class="pv-intro">
@@ -37,8 +37,9 @@ const violaImage = '/images/viola/viola-ion.webp';
 
   <section class="pv-section">
     <h2>Who holds your information</h2>
-    <p>Quest Labs, run by Makēda, is responsible for your information. In legal words, we are the "data controller".</p>
-    <p>Reach us any time: <a href="mailto:questlabs.world@proton.me">questlabs.world@proton.me</a> or <a href="/contact">questlabs.world/contact</a>.<br>Based in Germany, in the European Union.</p>
+    <!-- TODO adviser: add the controller's postal address. -->
+    <p>Mosaics in the Making LLC (trading as Quest Labs) is responsible for your information. In legal words, we are the "data controller".</p>
+    <p>Reach us any time: <a href="mailto:questlabs.world@proton.me">questlabs.world@proton.me</a> or <a href="/contact">questlabs.world/contact</a>.</p>
   </section>
 
   <section class="pv-section">
@@ -49,10 +50,19 @@ const violaImage = '/images/viola/viola-ion.webp';
         <tr><td>Get the zine</td><td>Your email</td><td>To send the zine and share new things with you</td><td>Your consent</td></tr>
         <tr><td>Sign up for Crew 02 or the Community Crew</td><td>Name, email, and the dream you choose to share</td><td>To prepare the crew together and stay in touch</td><td>Your consent, and steps you asked for before joining</td></tr>
         <tr><td>Pay for a seat</td><td>Payment details, handled by Stripe. We never see your full card number.</td><td>To take payment and keep records</td><td>Our agreement with you, and tax law</td></tr>
-        <tr><td>Visit the site</td><td>Page counts and download counts only, through GoatCounter. No cookies. No IP addresses stored.</td><td>To know if the zine is traveling</td><td>Legitimate interest, with almost nothing personal involved</td></tr>
+        <tr><td>Visit the site</td><td>Page visit counts only, through Umami. No cookies.</td><td>To know if the zine is traveling</td><td>Legitimate interest, with almost nothing personal involved</td></tr>
         <tr><td>Join a Sandbox Session</td><td>What you share in the room, and what Luma asks when you register</td><td>To hold the session and, only with your yes, add to the living library</td><td>Your consent</td></tr>
       </tbody>
     </table>
+  </section>
+
+  <!-- TODO adviser: review this whole section, including the wording on sending data to the USA. -->
+  <section class="pv-section">
+    <h2>Black Menagerie orders</h2>
+    <p>When you order a deck, we collect your name, email and shipping address through Stripe checkout.</p>
+    <p>We use them to take your payment and ship your order.<br>The legal reasons are our agreement with you, and tax law.</p>
+    <p>Our printer and shipper, The Game Crafter in the USA, receives your shipping address so it can print and send your order.</p>
+    <p>Payment records are kept as long as tax law requires.</p>
   </section>
 
   <section class="pv-section">
@@ -62,8 +72,10 @@ const violaImage = '/images/viola/viola-ion.webp';
       <li><strong>Netlify</strong> hosts this site and stores form sign-ups. It is based in the United States, so your form details may be stored there under EU-approved safeguards.</li>
       <li><strong>Stripe</strong> handles payments.</li>
       <li><strong>Proton</strong> carries our email, with strong encryption.</li>
-      <li><strong>GoatCounter</strong> counts visits without cookies.</li>
+      <!-- TODO adviser: confirm Umami settings (what it stores, where it is hosted). -->
+      <li><strong>Umami</strong> counts visits without cookies.</li>
       <li><strong>Luma</strong> handles Sandbox Session sign-ups.</li>
+      <li><strong>The Game Crafter</strong> prints and ships Black Menagerie decks. It is based in the United States.</li>
     </ul>
   </section>
 
@@ -101,7 +113,7 @@ const violaImage = '/images/viola/viola-ion.webp';
       <li>Add you to lists you didn't choose</li>
     </ul>
     <p>When we learn from our sessions, sometimes with the help of AI tools, we remove names and details first. Those notes stay private. They are not posted online.</p>
-    <p>Already on one of our lists from before, like a Sandbox list on Luma?<br>We're resetting how we care for data as we grow here in Europe.<br>If you'd rather not be there, tell us.<br>No harm, no foul.</p>
+    <p>Already on one of our lists from before, like a Sandbox list on Luma?<br>We're resetting how we care for data as we grow.<br>If you'd rather not be there, tell us.<br>No harm, no foul.</p>
   </section>
 
   <section class="pv-section">
@@ -115,7 +127,7 @@ const violaImage = '/images/viola/viola-ion.webp';
     <p>You're not alone.<br>We're never alone.</p>
   </section>
 
-  <p class="pv-footnote">If your information is ever exposed by accident, the law asks us to report it within 72 hours to the data protection authority, the official privacy watchdog in Germany. If it could affect you, we will tell you too, plainly.</p>
+  <p class="pv-footnote">If your information is ever exposed by accident, the law asks us to report it within 72 hours to the data protection authority, the official privacy watchdog. If it could affect you, we will tell you too, plainly.</p>
 
 </main>
 

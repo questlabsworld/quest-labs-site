@@ -874,6 +874,15 @@ const showBanner = bannerPages.includes(pathname.replace(/\/$/, '') || '/');
     .follow-strip a { color: var(--violet-light, #C4A8E8); text-decoration: none; }
     .follow-strip a:hover { text-decoration: underline; text-underline-offset: 3px; }
   </style>
+  <div class="legal-strip">
+    <a href="/privacy">Privacy</a> · <a href="/impressum">Impressum</a>
+    <!-- TODO adviser: no Terms or Refunds page exists yet. Add a link here once one is written. -->
+  </div>
+  <style>
+    .legal-strip { position: relative; z-index: 1; text-align: center; padding: 0 1rem 2rem; font-family: 'Space Mono', monospace; font-size: 0.75rem; letter-spacing: 0.08em; color: var(--text-faint, rgba(240,236,248,0.5)); }
+    .legal-strip a { color: var(--text-dim, rgba(240,236,248,0.7)); text-decoration: none; }
+    .legal-strip a:hover { text-decoration: underline; text-underline-offset: 3px; }
+  </style>
 
   <script is:inline>
     // Burger menu
